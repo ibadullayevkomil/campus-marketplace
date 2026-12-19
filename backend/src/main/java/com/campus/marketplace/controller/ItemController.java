@@ -28,4 +28,22 @@ public class ItemController {
         item.setStatus("PENDING_REVIEW");
         return itemRepository.save(item);
     }
+
+    // Sotuvchining o'z e'lonlari ro'yxati
+    @GetMapping("/seller/{sellerId}")
+    public List<Item> getSellerItems(@PathVariable Long sellerId) {
+        return itemRepository.findBySellerIdOrderByCreatedAtDesc(sellerId);
+    }
+
+    // E'lonni sotuvdan olib tashlash (Unpublish)
+    @PatchMapping("/{itemId}/unpublish")
+    public Item unpublishItem(@PathVariable Long itemId, @RequestParam Long userId) {
+        Item item = itemRepository.findById(itemId)
+                .orElseThrow(() -> new IllegalArgumentException("Item not found"));
+        if (!item.getSellerId().equals(userId)) {
+            throw new SecurityException("You can only unpublish your own listings");
+        }
+        item.setStatus("UNPUBLISHED");
+        return itemRepository.save(item);
+    }
 }

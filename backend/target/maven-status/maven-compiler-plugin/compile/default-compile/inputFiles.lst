@@ -1,11 +1,17 @@
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\config\WebConfig.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\controller\FileUploadController.java
+E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\controller\CommentController.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\repository\OrderRepository.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\controller\ItemController.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\entity\Order.java
+E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\repository\CommentRepository.java
+E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\controller\FavoriteController.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\exception\GlobalExceptionHandler.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\repository\UserRepository.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\controller\AdminController.java
+E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\repository\FavoriteRepository.java
+E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\entity\Comment.java
+E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\entity\Favorite.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\MarketplaceApplication.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\controller\AuthController.java
 E:\campus-marketplace\backend\src\main\java\com\campus\marketplace\repository\CategoryRepository.java
